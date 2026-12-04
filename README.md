@@ -69,8 +69,8 @@ October 2014 – April 2015
 
 ## Skills
 
-- Full Stack: ReactJS, NextJS, Node.js, NestJS, TypeScript, TailwindCSS
-- AI/ML: LangGraph, Large Language Models, RAG systems, Amazon Polly, SSML, Speech Marks, Sentiment Analysis, Azure AI, Natural Language Processing
+- Full Stack: ReactJS, Node.js, TypeScript, Python, FastAPI
+- AI/ML: LangGraph, Large Language Models, RAG systems, Amazon Polly, SSML, Speech Marks, Azure AI, Natural Language Processing
 - Cloud: AWS, Azure, GCP
-- Mobile (supporting): React Native, iOS, Android
+- Mobile: React Native, iOS, Android
 - Leadership: Team management, developer coaching
