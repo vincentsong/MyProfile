@@ -9,8 +9,8 @@
 ## Summary
 
 Senior Full-Stack Engineer in Sydney, most recently at Seven Network.
-Core stack is React / TypeScript on the front end and Node.js / NestJS
-on the back end, with Java / Kotlin mainly from Android development.
+Core stack is React / TypeScript on the front end and Node.js / Express
+on the back end.
 Recent work has focused on AI integration: RAG systems, AI agents and
 LLM-powered features in production products. Microsoft Certified: AI Engineer.
 Mobile experience (React Native, iOS, Android) supports the full-stack
@@ -26,10 +26,9 @@ work rather than standing as a separate direction.
 
 January 2025 – December 2026
 
-- Designed and built a RAG-based news chatbot on AWS Bedrock and OpenSearch: paragraph-based chunking (256-token child / 800-token parent, chosen over 500-token child chunks after a head-to-head RAGAS evaluation), top-k 50 retrieval with a reranker and deduplication, grounded answers with citations to sources, and parallel Lambda generation for answers and recommended questions (about 1–3 seconds).
-- Designed and built a production-ready AWS Polly text-to-speech service that turns news articles into audio on article updates: SNS → SQS FIFO queue, a Lambda orchestrator that builds SSML with custom pronunciation lexicons, Polly synthesis of MP3 plus word-level Speech Marks for real-time word highlighting in the player, audio stored in S3 (SSE-KMS, signed URLs) with metadata in PostgreSQL, and idempotency by content checksum to avoid re-synthesis. Recommended a 20% Neural / 80% Standard engine mix on cost versus quality (about $48/month at ~7.5M characters/month, versus $120 all-Neural). Release was pending a leadership cost/benefit decision.
+- Designed and built a RAG-based news chatbot on AWS Bedrock and OpenSearch.
+- Designed and built a production-ready AWS Polly text-to-speech service that turns news articles into audio on article updates.
 - Built a proof of concept for video and text sentiment analysis using AI agents built with LangGraph and LLMs.
-- Developing AI agents with LangGraph, including agent prototypes at Seven (video and text sentiment analysis), and starting an open-source AI Agent and RAG project.
 - Developed and maintained full-stack solutions for 7NEWS platforms on AWS, including React Native on mobile.
 
 ### Dolby Laboratories
