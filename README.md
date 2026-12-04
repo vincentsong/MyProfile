@@ -12,10 +12,9 @@ Senior Full-Stack Engineer in Sydney, most recently at Seven Network.
 Core stack is React / TypeScript on the front end and Node.js / Express
 on the back end.
 Recent work has focused on AI integration: RAG systems, AI agents and
-LLM-powered features AWS Bedrock. 
+LLM-powered features on AWS Bedrock. 
 Microsoft Certified: AI Engineer.
-Mobile experience (React Native, iOS, Android) supports the full-stack
-work rather than standing as a separate direction.
+Mobile experience (React Native, iOS, Android).
 
 ---
 
