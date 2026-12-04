@@ -1,106 +1,77 @@
 # Wenfeng Song
 
-**Application Architect of Web and Mobile**  
-Sydney, New South Wales, Australia
+### Senior Full-Stack Engineer | AI Integration & RAG
 
-[Email: vincentsong2008@gmail.com](mailto:vincentsong2008@gmail.com)  
-[LinkedIn: www.linkedin.com/in/vsong](https://www.linkedin.com/in/vsong)  
-Mobile: 0433 299 887
+### Email: vincentsong2008@gmail.com
 
----
+### Mobile: 0433299887
 
 ## Summary
 
-With 20 years of experience in Web/Mobile application design and development, ranging from iOS and Android native platform to Web ecosystem, React, Vue front-end and Node.js, C#/.net core, AWS/Azure in backend. I am passionate about full stack technologies covering multiple domains. I equally value leading teams, coaching developers, and promoting technologies beneficial to developers. My career goal is to release valuable applications and work collaboratively with teammates.
-
----
-
-## Skills
-
-| Category         | Skills                                                                                                                                                                                                                                           |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Front End        | JavaScript, TypeScript, Reactjs, Redux, Nextjs, Vue.js, Vuex, HTML5, CSS/SCSS, Tailwind, Bootstrap, CSS-in-JS, CSS Module, Chrome DevTool, Figma, ChakraUI, Storybook, WebRTC, WebGL, WebWorker, Vite, Rollup, Nx, ESLint, Jest, Playwright, OWASP |
-| Back End         | Nodejs, Fastify, Express, Nestjs, SQL/NoSQL DB, Micro Services, RESTful API, WebSocket, gRPC, MessageQueue, Monitor & Logging tools, AWS, Azure, Docker, Postman                                                |
-| Mobile & Desktop | iOS, Android, React Native, Electron, Swift, Kotlin, Objective-C, Java, NDK, XCFramework                                                                                                                                     |
-| DevOps           | Git, GitHub, GitHub Actions, GitLab, GitLab pipeline, Jenkins, Kubernetes, Netlify                                                                                                                                                               |
-| Others           | Agile, Scrum, Kanban, TDD, BDD, Confluence, Jira, UML, Python/Panda, AI Prompt                                                                                                                                                                   |
+Senior Full-Stack Engineer in Sydney, most recently at Seven Network.
+Core stack is React / TypeScript on the front end and Node.js / NestJS
+on the back end, with Java / Kotlin mainly from Android development.
+Recent work has focused on AI integration: RAG systems, AI agents and
+LLM-powered features in production products. Microsoft Certified: AI Engineer.
+Mobile experience (React Native, iOS, Android) supports the full-stack
+work rather than standing as a separate direction.
 
 ---
 
 ## Experience
 
-### **Seven West Media**
+### Seven News
 
-**Senior Full Stack Engineer**
-January 2025 - Present
-_Sydney_
+**Senior Full-Stack Engineer**
 
-- Maintained the front-end and back-end of 7news website systems to improve user experience.
-- Successfully integrated election data APIs and implemented related react components
-- Improved the React Native 7new application by adding tablet support and resolving navigation bugs,
+January 2025 – December 2026
 
-### **Dolby Laboratories**
+- Designed and built a RAG-based news chatbot on AWS Bedrock and OpenSearch: paragraph-based chunking (256-token child / 800-token parent, chosen over 500-token child chunks after a head-to-head RAGAS evaluation), top-k 50 retrieval with a reranker and deduplication, grounded answers with citations to sources, and parallel Lambda generation for answers and recommended questions (about 1–3 seconds).
+- Designed and built a production-ready AWS Polly text-to-speech service that turns news articles into audio on article updates: SNS → SQS FIFO queue, a Lambda orchestrator that builds SSML with custom pronunciation lexicons, Polly synthesis of MP3 plus word-level Speech Marks for real-time word highlighting in the player, audio stored in S3 (SSE-KMS, signed URLs) with metadata in PostgreSQL, and idempotency by content checksum to avoid re-synthesis. Recommended a 20% Neural / 80% Standard engine mix on cost versus quality (about $48/month at ~7.5M characters/month, versus $120 all-Neural). Release was pending a leadership cost/benefit decision.
+- Built a proof of concept for video and text sentiment analysis using AI agents built with LangGraph and LLMs.
+- Developing AI agents with LangGraph, including agent prototypes at Seven (video and text sentiment analysis), and starting an open-source AI Agent and RAG project.
+- Developed and maintained full-stack solutions for 7NEWS platforms on AWS, including React Native on mobile.
 
-**Staff Engineer**  
-February 2020 - November 2024 (4 years 9 months)  
-_Sydney_
+### Dolby Laboratories
 
-- Contributed to Dolby.io, a large-scale, low-latency live streaming SaaS platform:
-  * Developed and released the Millicast Ultra Low Latency Live Stream Web SDK using JavaScript, WebRTC, and modern web technologies.
-  * Spearheaded the H.264 Frame Metadata Solution, enhancing SDK functionality for customers.
-  * Integrated DRM into the Millicast WebRTC SDK to improve security.
-  * Maintained the customer dashboard which is enabling service management and stream monitoring features.
+**Staff Engineer / Senior Software Engineer**
 
-- Developed API gateway with Fastify and Node.js for Dolby.io user authentication, communicated with other media processing microservices
+February 2020 – November 2024
 
-- Directed an offshore team to create an open-source React UI components library for video call services, simplifying customer development with Dolby.io. Built a demo video call application using the library.
+- WebRTC SDK (Millicast) and low-code React SDK for Dolby.io.
+- Multi-tenant SaaS portal and dashboard for Dolby.io.
+- Led local and overseas engineering teams.
 
-### **ResMed**
+### ResMed
 
-**Innovation Mobile Application Developer**  
-May 2015 - February 2020 (4 years 10 months)  
-_Bella Vista Business Park NSW_
+**Senior Software Engineer**
 
-- Implemented Bluetooth communication stacks for iOS and Android, enabling end-user applications and legacy testing systems via TCP. Utilized technologies like iOS ExternalAccessory MFi, iOS CoreBluetooth, Android Bluetooth Classic, and Android BLE API.
+May 2015 – February 2020
 
-- Collaborated with sleep researchers and data scientists to integrate machine learning and augmented reality (AR) into iOS apps using CreateML, ARKit, and Vision frameworks. Released a mask detection and recommendation feature.
+- Built web and mobile applications for ResMed's CPAP solution, including a proof of concept for a mask recommendation system using Apple's Vision and CoreML frameworks.
 
-- Built engineering tools for electrical and mechanical engineers’ test farms using React Native, Node.js, and Electron.
+### Yahoo7 (Sydney)
 
-### **Yahoo7**  
+**Senior Software Engineer**
 
-**Senior Software Engineer**  
-October 2014 - April 2015 (7 months)
+October 2014 – April 2015
 
-- 7News and 7Plus. Collaborated with cross-functional teams, including designers, product managers, and QA engineers, to deliver user-focused features that seamlessly integrated across all platforms, ensuring a consistent and intuitive experience for users.
-
-### **Sony Music Entertainment**
-
-**Senior iOS Developer**  
-September 2011 - August 2013 (2 year)
-
-- Developed CoronaMusic and Songl music streaming mobile applications.
-- Assisted in backend development using Java and Spring framework.
-
-### **Sony Mobile Communications**
-
-**Lead Engineer**  
-May 2007 - June 2010 (3 years 2 months)  
-_Beijing, China_
-
-- Led UI team to develop the social networking app for T-Mobile.
-- Architected and customised MMS app in Android platform for Sony Ericsson.
-
-### **Beijing CECW Communication Research Center Co Ltd**
-
-**Software Engineer**  
-March 2005 - February 2007 (2 years)
-
-- Mobile Phone firmware development in C/C++.
+- Developed web and mobile applications.
 
 ---
 
-## Education
+## Certifications
 
-**Yanshan University**  
-Bachelor of Computer Science (1999 - 2003)
+- Microsoft Certified: AI Engineer (Azure AI Language). Credential ID: 642727313092AFDB
+- Microsoft Applied Skills: Build a natural language processing solution with Azure AI Language. Credential ID 10F405928B7DC161
+- AIM Certified New Leader, Australian Institute of Management. Credential ID 3f92b682-ef22-473b-907f-f3ed2effd4b8
+
+---
+
+## Skills
+
+- Full Stack: ReactJS, NextJS, Node.js, NestJS, TypeScript, TailwindCSS
+- AI/ML: LangGraph, Large Language Models, RAG systems, Amazon Polly, SSML, Speech Marks, Sentiment Analysis, Azure AI, Natural Language Processing
+- Cloud: AWS, Azure, GCP
+- Mobile (supporting): React Native, iOS, Android
+- Leadership: Team management, developer coaching
