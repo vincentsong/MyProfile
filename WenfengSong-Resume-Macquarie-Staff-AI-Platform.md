@@ -33,7 +33,6 @@ Target role: Macquarie — Staff Engineer, Enterprise AI Platform (job 23571).
 January 2025 – December 2026
 
 - Designed and built a RAG-based news chatbot on AWS Bedrock and OpenSearch, serving news content with cited answers. Custom paragraph-based chunking (child 256 tokens / parent 800 tokens, chosen over a 500-token child after a head-to-head RAGAS evaluation); retrieval top-k 50 → reranker + deduplication → top 3–5 passages to the LLM; answers grounded in retrieved content with citations; answer generation and recommended-question generation run as two parallel Lambdas (~1–3 seconds total).
-- Built a proof of concept for video and text sentiment analysis using AI agents built with LangGraph and LLMs, with tool calling and multi-step reasoning.
 - Designed and built a production-ready AWS Polly text-to-speech service that turns news articles into audio on article updates (SNS → SQS FIFO → Lambda orchestrator, SSML with custom pronunciation lexicons, MP3 plus word-level Speech Marks for real-time highlighting, S3 SSE-KMS storage). Release was pending a leadership cost/benefit decision.
 - Designed event-driven ingestion for the RAG system: article updates via SNS fan-out and SQS queues with retries and dead-letter queues; S3 as the source of truth with periodic reconciliation against OpenSearch.
 - Developed and maintained full-stack solutions for 7NEWS platforms on AWS, including React Native on mobile.
