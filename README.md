@@ -4,7 +4,7 @@
 
 Sydney, NSW | 0433 299887 | vincentsong2008@gmail.com | [LinkedIn](https://www.linkedin.com/in/vsong/)
 
-## Executive Summary
+## Professional Summary
 
 Senior Full-Stack Engineer with extensive experience designing and developing scalable web, mobile and cloud-based applications across media, technology and healthcare environments. Strong technical expertise across React, TypeScript, Node.js and AWS, complemented by hands-on experience integrating generative AI, large language models, RAG architectures and AI agents into practical applications.
 
