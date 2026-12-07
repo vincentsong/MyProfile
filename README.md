@@ -6,9 +6,9 @@ Sydney, NSW | 0433 299887 | vincentsong2008@gmail.com | [LinkedIn](https://www.l
 
 ## Professional Summary
 
-Senior Full-Stack Engineer in Sydney with 15+ years building web, mobile and cloud products across media, healthcare and technology. Core stack is React / TypeScript on the front end and Node.js / Express on the back end, with Python for AI work — RAG systems, LangGraph agents and LLM-powered features on AWS Bedrock.
+Senior Full-Stack Engineer with extensive experience designing and developing scalable web, mobile and cloud-based applications across media, technology and healthcare environments. Strong technical expertise across React, TypeScript, Node.js, Python and AWS, complemented by hands-on experience integrating generative AI, large language models, RAG architectures and AI agents into practical applications.
 
-Most recently at Seven Network, where I built a production RAG news chatbot and a production-ready AWS Polly text-to-speech service. Previously at Dolby, I built SDKs and a multi-tenant SaaS platform and led local and overseas engineering teams. Microsoft Certified AI Engineer, focused on putting generative AI into real products.
+Experienced in building SaaS platforms, developing reusable SDKs and delivering production-grade software solutions. Combines strong full-stack engineering capabilities with cloud architecture knowledge and experience leading distributed engineering teams. Microsoft Certified AI Engineer with a focus on applying emerging technologies to solve real-world business and customer challenges.
 
 Available at short notice, and open to both permanent and contracting opportunities.
 
@@ -16,9 +16,9 @@ Available at short notice, and open to both permanent and contracting opportunit
 
 | Full-Stack Software Engineering | Artificial Intelligence & Machine Learning |
 | --- | --- |
-| React, React Native & TypeScript<br>Node.js, Express & NestJS<br>Python<br>REST API Development<br>Web & Mobile Application Development<br>SaaS Platforms & SDK Development | Generative AI & Large Language Models (LLMs)<br>Retrieval-Augmented Generation (RAG)<br>AI Agents & LangGraph<br>Natural Language Processing (NLP)<br>AWS Bedrock, Azure AI & OpenSearch / Vector Search<br>RAGAS Evaluation |
+| React, React Native & TypeScript<br>Node.js, Express & Python<br>FastAPI & REST API Development<br>Web & Mobile Application Development<br>SaaS Platforms & SDK Development | Generative AI & Large Language Models (LLMs)<br>Retrieval-Augmented Generation (RAG)<br>AI Agents & LangGraph<br>Natural Language Processing (NLP)<br>Azure AI, AWS Bedrock & Machine Learning Integration |
 | **Cloud & Platform Engineering** | **Technical Leadership & Delivery** |
-| Amazon Web Services (AWS)<br>Microsoft Azure & Google Cloud Platform<br>Serverless & Event-Driven Architecture (Lambda, SNS / SQS)<br>Cloud-Based Application Development<br>Multi-Tenant SaaS Architecture | Technical Design & Solution Development<br>Engineering Team Leadership<br>Distributed & Offshore Team Collaboration<br>Developer Coaching & Mentoring<br>Software Development & Delivery |
+| Amazon Web Services (AWS)<br>Microsoft Azure & Google Cloud Platform<br>Cloud-Based Application Development<br>Multi-Tenant SaaS Architecture<br>Search, Speech & AI Services Integration | Technical Design & Solution Development<br>Engineering Team Leadership<br>Distributed & Offshore Team Collaboration<br>Developer Coaching & Mentoring<br>Software Development & Delivery |
 
 ## Professional Experience
 
@@ -26,13 +26,12 @@ Available at short notice, and open to both permanent and contracting opportunit
 
 **Senior Full-Stack Engineer**
 
-Senior engineer on 7NEWS digital platforms, with recent work focused on AI features built on AWS Bedrock — RAG, agents and text-to-speech — alongside full-stack delivery across web and React Native mobile.
+Contributed to the development of digital news platforms and AI-powered applications, combining full-stack engineering expertise with emerging AI technologies and cloud-based services.
 
-- Designed and built a RAG news chatbot on AWS Bedrock and OpenSearch, serving cited answers from news content. Custom paragraph chunking (child 256 tokens / parent 800 tokens, chosen over a 500-token child after a head-to-head RAGAS evaluation); retrieval top-k 50 → reranker + deduplication → top 3–5 passages to the LLM; answer and recommended-question generation run as two parallel Lambdas in about 1–3 seconds.
-- Designed and built a production-ready AWS Polly text-to-speech service that turns news articles into audio on article updates (SNS → SQS FIFO → Lambda orchestrator, SSML with custom pronunciation lexicons, MP3 plus word-level Speech Marks, S3 SSE-KMS storage). Release was pending a leadership cost / benefit decision.
-- Built event-driven ingestion for the RAG system: article updates via SNS fan-out and SQS queues with retries and dead-letter queues, with S3 as the source of truth and periodic reconciliation against OpenSearch.
-- Developed a proof of concept for video and text sentiment analysis using AI agents built with LangGraph and LLMs.
-- Developed and maintained full-stack solutions across 7NEWS digital platforms on AWS, including React Native on mobile.
+- Designed and developed a Retrieval-Augmented Generation (RAG) news chatbot using AWS Bedrock and OpenSearch, enabling users to interact with news content through an AI-powered conversational interface.
+- Architected and delivered a production-ready text-to-speech service using AWS Polly, automatically converting news articles into audio when content is updated.
+- Developed a proof of concept for video and text sentiment analysis, leveraging AI agents, LangGraph and large language models (LLMs).
+- Developed and maintained full-stack solutions across 7NEWS digital platforms, leveraging AWS cloud services and React Native mobile technologies.
 
 ### Dolby Laboratories | February 2020 – November 2024
 
