@@ -1,76 +1,67 @@
-# Wenfeng Song
+# Vincent Song
 
-### Senior Full-Stack Engineer | AI Integration & RAG
+**Senior Full-Stack Engineer | AI & Cloud Solutions**
 
-### Email: vincentsong2008@gmail.com
+Sydney, NSW | 0433 299887 | vincentsong2008@gmail.com | [LinkedIn](https://www.linkedin.com/in/vsong/)
 
-### Mobile: 0433299887
+## Executive Summary
 
-## Summary
+Senior Full-Stack Engineer with extensive experience designing and developing scalable web, mobile and cloud-based applications across media, technology and healthcare environments. Strong technical expertise across React, TypeScript, Node.js and AWS, complemented by hands-on experience integrating generative AI, large language models, RAG architectures and AI agents into practical applications.
 
-Senior Full-Stack Engineer in Sydney, most recently at Seven Network.
-Core stack is React / TypeScript on the front end and Node.js / Express
-on the back end.
-Recent work has focused on AI integration: RAG systems, AI agents and
-LLM-powered features on AWS Bedrock. 
-Microsoft Certified: AI Engineer.
-Mobile experience (React Native, iOS, Android).
+Experienced in building SaaS platforms, developing reusable SDKs and delivering production-grade software solutions. Combines strong full-stack engineering capabilities with cloud architecture knowledge and experience leading distributed engineering teams. Microsoft Certified AI Engineer with a focus on applying emerging technologies to solve real-world business and customer challenges.
 
----
+Available at short notice, and open to both permanent and contracting opportunities.
 
-## Experience
+## Skills & Expertise
 
-### Seven News
+| Full-Stack Software Engineering | Artificial Intelligence & Machine Learning |
+| --- | --- |
+| React, React Native & TypeScript<br>Node.js, Express & Python<br>FastAPI & REST API Development<br>Web & Mobile Application Development<br>SaaS Platforms & SDK Development | Generative AI & Large Language Models (LLMs)<br>Retrieval-Augmented Generation (RAG)<br>AI Agents & LangGraph<br>Natural Language Processing (NLP)<br>Azure AI, AWS Bedrock & Machine Learning Integration |
+| **Cloud & Platform Engineering** | **Technical Leadership & Delivery** |
+| Amazon Web Services (AWS)<br>Microsoft Azure & Google Cloud Platform<br>Cloud-Based Application Development<br>Multi-Tenant SaaS Architecture<br>Search, Speech & AI Services Integration | Technical Design & Solution Development<br>Engineering Team Leadership<br>Distributed & Offshore Team Collaboration<br>Developer Coaching & Mentoring<br>Software Development & Delivery |
+
+## Professional Experience
+
+### Seven News | January 2025 – December 2026
 
 **Senior Full-Stack Engineer**
 
-January 2025 – December 2026
+Contributed to the development of digital news platforms and AI-powered applications, combining full-stack engineering expertise with emerging AI technologies and cloud-based services.
 
-- Designed and built a RAG-based news chatbot on AWS Bedrock and OpenSearch.
-- Designed and built a production-ready AWS Polly text-to-speech service that turns news articles into audio on article updates.
-- Built a proof of concept for video and text sentiment analysis using AI agents built with LangGraph and LLMs.
-- Developed and maintained full-stack solutions for 7NEWS platforms on AWS, including React Native on mobile.
+- Designed and developed a Retrieval-Augmented Generation (RAG) news chatbot using AWS Bedrock and OpenSearch, enabling users to interact with news content through an AI-powered conversational interface.
+- Architected and delivered a production-ready text-to-speech service using AWS Polly, automatically converting news articles into audio when content is updated.
+- Developed a proof of concept for video and text sentiment analysis, leveraging AI agents, LangGraph and large language models (LLMs).
+- Developed and maintained full-stack solutions across 7NEWS digital platforms, leveraging AWS cloud services and React Native mobile technologies.
 
-### Dolby Laboratories
+### Dolby Laboratories | February 2020 – November 2024
 
 **Staff Engineer / Senior Software Engineer**
 
-February 2020 – November 2024
+Worked within Dolby's engineering organisation developing software development kits, cloud-based platforms and developer tools supporting the Dolby.io technology ecosystem.
 
-- WebRTC SDK (Millicast) and low-code React SDK for Dolby.io.
-- Multi-tenant SaaS portal and dashboard for Dolby.io.
-- Led local and overseas engineering teams.
+- Contributed to the development of the WebRTC SDK (Millicast), supporting real-time audio and video streaming capabilities.
+- Developed a low-code React SDK for Dolby.io, enabling developers to integrate Dolby technologies and capabilities into their own applications.
+- Designed and developed a multi-tenant SaaS portal and dashboard for the Dolby.io platform.
+- Led and coordinated local and overseas engineering teams, supporting technical delivery and collaboration across distributed development environments.
 
-### ResMed
-
-**Senior Software Engineer**
-
-May 2015 – February 2020
-
-- Built web and mobile applications for ResMed's CPAP solution, including a proof of concept for a mask recommendation system using Apple's Vision and CoreML frameworks.
-
-### Yahoo7 (Sydney)
+### ResMed | May 2015 – February 2020
 
 **Senior Software Engineer**
 
-October 2014 – April 2015
+Developed web and mobile applications supporting ResMed's connected healthcare and CPAP solutions, contributing to digital products designed to improve patient experiences and support respiratory care.
 
-- Developed web and mobile applications.
+- Designed and developed web and mobile applications supporting ResMed's CPAP product ecosystem.
+- Contributed to the development of a proof of concept for a mask recommendation system, leveraging Apple's Vision and CoreML frameworks.
+- Applied full-stack software engineering capabilities to develop and enhance digital healthcare applications across mobile and web environments.
 
----
+### Yahoo7 | October 2014 – April 2015
 
-## Certifications
+**Senior Software Engineer**
 
-- Microsoft Certified: AI Engineer (Azure AI Language). Credential ID: 642727313092AFDB
-- Microsoft Applied Skills: Build a natural language processing solution with Azure AI Language. Credential ID 10F405928B7DC161
-- AIM Certified New Leader, Australian Institute of Management. Credential ID 3f92b682-ef22-473b-907f-f3ed2effd4b8
+Developed and maintained web and mobile applications within Yahoo7's digital media environment, contributing to the delivery of online products and services.
 
----
+## Certifications & Professional Development
 
-## Skills
-
-- Full Stack: ReactJS, Node.js, TypeScript, Python, FastAPI
-- AI/ML: LangGraph, Large Language Models, RAG systems, Amazon Polly, SSML, Speech Marks, Azure AI, Natural Language Processing
-- Cloud: AWS, Azure, GCP
-- Mobile: React Native, iOS, Android
-- Leadership: Team management, developer coaching
+- Microsoft Certified: AI Engineer – Azure AI Language
+- Microsoft Applied Skills: Build a Natural Language Processing Solution with Azure AI Language
+- AIM Certified New Leader – Australian Institute of Management
