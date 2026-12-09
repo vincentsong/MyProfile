@@ -16,7 +16,7 @@ Available at short notice, and open to both permanent and contracting opportunit
 
 | Full-Stack Software Engineering | Artificial Intelligence & Machine Learning |
 | --- | --- |
-| React, React Native & TypeScript<br>Node.js, Express & Python<br>FastAPI & REST API Development<br>Web & Mobile Application Development<br>SaaS Platforms & SDK Development | Generative AI & Large Language Models (LLMs)<br>Retrieval-Augmented Generation (RAG)<br>AI Agents & LangGraph<br>Natural Language Processing (NLP)<br>Azure AI, AWS Bedrock & Machine Learning Integration |
+| React, React Native & TypeScript<br>Node.js, Express & Python<br>FastAPI & REST API Development<br>Web & Mobile Application Development<br>SaaS Platforms & SDK Development | Generative AI & Large Language Models (LLMs)<br>Retrieval-Augmented Generation (RAG)<br>AI Agents, LangGraph & MCP<br>Natural Language Processing (NLP)<br>Azure AI, AWS Bedrock & Machine Learning Integration |
 | **Cloud & Platform Engineering** | **Technical Leadership & Delivery** |
 | Amazon Web Services (AWS)<br>Microsoft Azure & Google Cloud Platform<br>Cloud-Based Application Development<br>Multi-Tenant SaaS Architecture<br>Search, Speech & AI Services Integration | Technical Design & Solution Development<br>Engineering Team Leadership<br>Distributed & Offshore Team Collaboration<br>Developer Coaching & Mentoring<br>Software Development & Delivery |
 
@@ -31,6 +31,7 @@ Contributed to the development of digital news platforms and AI-powered applicat
 - Designed and developed a Retrieval-Augmented Generation (RAG) news chatbot using AWS Bedrock and OpenSearch, enabling users to interact with news content through an AI-powered conversational interface.
 - Architected and delivered a production-ready text-to-speech service using AWS Polly, automatically converting news articles into audio when content is updated.
 - Developed a proof of concept for video and text sentiment analysis, leveraging AI agents, LangGraph and large language models (LLMs).
+- Built an open-source MCP server in TypeScript/Node.js for the Melodies music API ([melodies-mcp-server](https://github.com/vincentsong/melodies-mcp-server)), exposing track search by genre, mood and tempo so an LLM agent could select music for video.
 - Developed and maintained full-stack solutions across 7NEWS digital platforms, leveraging AWS cloud services and React Native mobile technologies.
 
 ### Dolby Laboratories | February 2020 – November 2024
