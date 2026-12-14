@@ -30,7 +30,7 @@ Contributed to the development of digital news platforms and AI-powered applicat
 
 - Designed and developed a Retrieval-Augmented Generation (RAG) news chatbot using AWS Bedrock and OpenSearch, enabling users to interact with news content through an AI-powered conversational interface.
 - Architected and delivered a production-ready text-to-speech service using AWS Polly, automatically converting news articles into audio when content is updated.
-- Developed a proof of concept for video and text sentiment analysis, leveraging AI agents, LangGraph and large language models (LLMs).
+- Built a proof of concept for video and text sentiment analysis as a deterministic LangGraph workflow orchestrating LLM calls, intended to support future ad-video placement recommendations for human decision-makers.
 - Built an open-source MCP server in TypeScript/Node.js for the Melodies music API ([melodies-mcp-server](https://github.com/vincentsong/melodies-mcp-server)), exposing track search by genre, mood and tempo so an LLM agent could select music for video.
 - Developed and maintained full-stack solutions across 7NEWS digital platforms, leveraging AWS cloud services and React Native mobile technologies.
 
